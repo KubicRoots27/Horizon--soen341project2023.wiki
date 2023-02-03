@@ -14,6 +14,11 @@ Discussed the next meeting schedule and tasks.
 Went through our strengths to know how to split the tasks. 
 Christina couldn’t attend however she contributed and did a good job for sprint one.
 
+Meeting 3
+28-JAN-2023
+ATTENDED: Arsh, Sarmad, Christina, Patrick, Mario.
+Assigned the responsibilities of each member.
+
 
 
 
