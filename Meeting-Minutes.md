@@ -19,6 +19,14 @@ Meeting 3
 ATTENDED: Arsh, Sarmad, Christina, Patrick, Mario.
 Assigned the responsibilities of each member.
 
+Meeting 4
+31-jan-2023
+Attended: All
+Duration one hour
+Css/html: Bachar, Mario , Sarmad
+Javascript : Chris, Arsh, Patrick
+Task breakdown among us.
+connected with our 6th group member and explained our vision to him.
 
 
 
